@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" font-family="system-ui, sans-serif" font-size="14">
+  <title>Signal flow: microphone to ESP32 to LED strip</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="640" height="160" fill="#f6f7f9"/>
+  <g fill="#ffffff" stroke="#334155" stroke-width="2">
+    <rect x="20" y="50" width="150" height="60" rx="8"/>
+    <rect x="245" y="50" width="150" height="60" rx="8"/>
+    <rect x="470" y="50" width="150" height="60" rx="8"/>
+  </g>
+  <g fill="#0f172a" text-anchor="middle">
+    <text x="95" y="77">I2S microphone</text>
+    <text x="95" y="96" font-size="12" fill="#475569">INMP441</text>
+    <text x="320" y="77">ESP32</text>
+    <text x="320" y="96" font-size="12" fill="#475569">FFT + effects</text>
+    <text x="545" y="77">LED strip</text>
+    <text x="545" y="96" font-size="12" fill="#475569">WS2812B</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#a)">
+    <path d="M170 80 H240"/>
+    <path d="M395 80 H465"/>
+  </g>
+  <g fill="#2563eb" font-size="12" text-anchor="middle">
+    <text x="207" y="70">audio</text>
+    <text x="430" y="70">data</text>
+  </g>
+</svg>
